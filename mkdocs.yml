@@ -1,6 +1,10 @@
 site_name: NexaBank Documentation
 site_description: How the NexaBank banking web application and its AI assistant are built, run and deployed.
 docs_dir: docs
+copyright: NexaBank documentation &middot; MIT License
+
+extra:
+  generator: false
 
 exclude_docs: |
   requirements.txt
