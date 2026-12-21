@@ -43,3 +43,10 @@ build/
 *.tfstate.*
 crash.log
 terraform/backend.hcl
+
+### Python virtual env ###
+.venv/
+
+### MkDocs build output ###
+_site/
+site/
