@@ -108,4 +108,11 @@ All application settings are in `backend/src/main/resources/application.properti
 | `DDL_AUTO` | app | `validate` | Hibernate schema mode. Keep `validate`, because Flyway owns the schema |
 | `SHOW_SQL` | app | `false` | Log SQL statements |
 
-Other settings in the file have no placeholder but can still be overridden through Spring Boot's normal property sources. The ones worth knowing are `ollama.connect-timeout-ms=5000`, `ollama.read-timeout-ms=120000`, `spring.threads.virtual.enabled=true` and `management.endpoints.web.exposure.include=health`.
+Other settings in the file have no `${…}` placeholder. You can still override them through Spring Boot's normal property sources. The ones worth knowing:
+
+| Property | Value | Effect |
+|---|---|---|
+| `ollama.connect-timeout-ms` | `5000` | How long the app waits to connect to Ollama |
+| `ollama.read-timeout-ms` | `120000` | How long the app waits for a chat answer |
+| `spring.threads.virtual.enabled` | `true` | Requests run on Java 21 virtual threads |
+| `management.endpoints.web.exposure.include` | `health` | Only the health actuator endpoint is exposed |
